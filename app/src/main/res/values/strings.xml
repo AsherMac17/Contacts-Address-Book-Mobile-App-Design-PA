@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Asher Macdonald - Contacts Address Book</string>
+
+    <string name="txt_title">Contacts Address Book</string>
+    <string name="txt_category">A Contacts</string>
+
+    <string name="txt_alex_name">Alex Morgan</string>
+    <string name="txt_avery_name">Avery Johnson</string>
+
+    <string name="btn_alex">View Details</string>
+    <string name="btn_avery">View Details</string>
+
+    <string name="txt_alex_address">123 Main Street, Chesapeake, VA 23320</string>
+    <string name="txt_alex_phone">(757) 555-0123</string>
+    <string name="txt_alex_email">alex.morgan@gmail.com</string>
+
+    <string name="txt_avery_address">456 Oak Avenue, Virginia Beach, VA 23451</string>
+    <string name="txt_avery_phone">(757) 555-0456</string>
+    <string name="txt_avery_email">avery.johnson@gmail.com</string>
+
+    <string name="txt_address">Address:</string>
+    <string name="txt_phone">Phone Number:</string>
+    <string name="txt_email">Email Address:</string>
+</resources>
